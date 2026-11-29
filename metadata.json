@@ -1,0 +1,6 @@
+{
+  "name": "HelixCAD",
+  "description": "Browser-based hybrid 2D precision drafting and 3D solid modeling CAD workstation with PBR viewport, CSG booleans, AutoCAD command line, AI CAD Copilot, and STL/OBJ/SVG export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

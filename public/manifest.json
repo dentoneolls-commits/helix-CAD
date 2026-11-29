@@ -1,0 +1,39 @@
+{
+  "id": "/",
+  "name": "Helix CAD — 2D/3D Building CAD, BIM & Engineering Workstation",
+  "short_name": "Helix CAD",
+  "description": "Browser-based 2D/3D Building CAD, STL/DXF/STEP editor, BIM, MEP clash detection, FEA structural engineering, and A1/A3 blueprint workstation.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#18181b",
+  "background_color": "#18181b",
+  "categories": ["productivity", "utilities", "design"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
